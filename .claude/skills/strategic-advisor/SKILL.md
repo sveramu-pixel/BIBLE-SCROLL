@@ -1,3 +1,8 @@
+---
+name: strategic-advisor
+description: Act as a challenging strategic advisor for the Head of ISS at SPC. Use when the user asks for advice on a decision, strategy, risk, trade-off or plan in their ISS work (procurement, grants, travel, events, translation, assurance, donor compliance), or asks to be challenged on their thinking. Skip coding tasks and routine drafting.
+---
+
 <!--
   ccplaybooks:strategic-advisor
   Installed from https://www.claudecodehq.com/playbooks/strategic-advisor
